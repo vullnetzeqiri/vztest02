@@ -1,0 +1,12 @@
+{
+  "name": "vullnetzeqiri-vztest02",
+  "version": "1.0.0",
+  "description": "vullnetzeqiri-vztest02",
+  "repositoryLayout": {
+    "format": "json",
+    "formatVersion": "6",
+    "keepClient": "false",
+    "metaInformation": ".gctsmetadata/",
+    "tableContent": "true"
+  }
+}
