@@ -16,6 +16,7 @@ CLASS ZVZ_CL_PC_TEST_04 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.
-    out->write( 'Hello World!' ).
+    FINAL(lv_message) = `Hello World`.
+    out->write( lv_message ).
   ENDMETHOD.
 ENDCLASS.
